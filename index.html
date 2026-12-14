@@ -62,6 +62,9 @@
 
   /* featured */
   .featured{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr}
+  a.featured{transition:transform .25s,border-color .25s}
+  a.featured:hover{transform:translateY(-4px);border-color:#34405a}
+  a.featured:hover .link{gap:12px}
   .featured .media{position:relative;min-height:420px;background:#000}
   .featured .media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .featured .media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--card))}
@@ -98,6 +101,7 @@
   .card .desc{font-size:14px;margin-bottom:16px}
   .card ul.contrib{grid-template-columns:1fr;margin:0 0 20px;font-size:13.5px}
   .card .thumb.duo{aspect-ratio:auto;display:grid;grid-template-columns:1fr 1fr;gap:2px}
+  .card .thumb.steam{aspect-ratio:460/215} /* Steam header capsules: show whole, logo not cropped */
   .card .thumb.duo img{aspect-ratio:16/9}
   .card.wide{flex-direction:row;align-items:center}
   .card.wide .thumb{width:38%;flex-shrink:0}
@@ -156,6 +160,7 @@
     <a href="#" class="logo">PW<span>.</span></a>
     <ul>
       <li><a href="#games">Games</a></li>
+      <li><a href="#indie">My games</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -188,7 +193,7 @@
       <p>The biggest project I've worked on - I was one of the main developers behind its core systems and gameplay.</p>
     </div>
 
-    <div class="featured reveal">
+    <a class="featured reveal" href="https://play.google.com/store/apps/details?id=com.winter.breaker" target="_blank" rel="noopener">
       <div class="media">
         <img src="https://play-lh.googleusercontent.com/sDYF9hkz-DMkwyJVcksbzY6OVCxbDZRd1XmpLGrCpsslCF_5M-FLduRfK4wiYgurGP63z_SwkhNtIVDdAwDGEA=w1052-h592" alt="Frost World gameplay" loading="lazy">
       </div>
@@ -199,7 +204,7 @@
         </div>
         <div class="badges">
           <span class="badge hl">15M+ downloads</span>
-          <span class="badge">★ 4.1 · 180k+ reviews</span>
+          <span class="badge" data-stat="frostworld.rating">★ 4.2 · 196k+ ratings</span>
           <span class="badge">Core developer</span>
         </div>
         <p class="desc">A survival crafting game set in a frozen post-apocalyptic world. I built a large share of its core systems and most of the gameplay layer:</p>
@@ -215,9 +220,9 @@
           <li>SDK integration</li>
           <li>Performance optimization</li>
         </ul>
-        <a class="link" href="https://play.google.com/store/apps/details?id=com.winter.breaker" target="_blank" rel="noopener">View on Google Play →</a>
+        <span class="link">View on Google Play →</span>
       </div>
-    </div>
+    </a>
     <div class="strip reveal">
       <img src="https://play-lh.googleusercontent.com/cTCmqBzglG0HUYeZNBX0gx4lAUGB8quBOglRykxidpaCkPEVqKLzS53paxHFMcuxwGa8aXfudJ_IxHOJ8gCVug=w526-h296" alt="Frost World screenshot" loading="lazy">
       <img src="https://play-lh.googleusercontent.com/DHKCudkZEuEsCpFBG2XFidb26WLouT1Mn1MUuXddfGYU1u9K3iAiwuGGiw-oOMaI5dek9MNQOqUiRr2qYC-y2g=w526-h296" alt="Frost World screenshot" loading="lazy">
@@ -284,7 +289,7 @@
     </div>
     <div class="grid">
       <a class="card reveal" href="https://store.steampowered.com/app/1674900/Train_Yard_Builder/" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1674900/header.jpg" alt="Train Yard Builder" loading="lazy"></div>
+        <div class="thumb steam"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1674900/header.jpg" alt="Train Yard Builder" loading="lazy"></div>
         <div class="body">
           <div class="game-top"><div><h3>Train Yard Builder</h3><small>GameFormatic · PC · 2024</small></div></div>
           <div class="badges"><span class="badge">71% positive on Steam</span></div>
@@ -293,7 +298,7 @@
         </div>
       </a>
       <a class="card reveal" href="https://store.steampowered.com/app/1387500/Offroad_Mechanic_Simulator/" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1387500/header.jpg" alt="Offroad Mechanic Simulator" loading="lazy"></div>
+        <div class="thumb steam"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1387500/header.jpg" alt="Offroad Mechanic Simulator" loading="lazy"></div>
         <div class="body">
           <div class="game-top"><div><h3>Offroad Mechanic Simulator</h3><small>GameFormatic · PC · 2023</small></div></div>
           <div class="badges"><span class="badge">70% positive on Steam</span></div>
@@ -302,7 +307,7 @@
         </div>
       </a>
       <a class="card reveal" href="https://store.steampowered.com/app/1887260/Timberman_VR/" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887260/header.jpg" alt="Timberman VR" loading="lazy"></div>
+        <div class="thumb steam"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887260/header.jpg" alt="Timberman VR" loading="lazy"></div>
         <div class="body">
           <div class="game-top"><div><h3>Timberman VR</h3><small>GameFormatic · VR · 2022</small></div></div>
           <div class="badges"><span class="badge">82% positive on Steam</span></div>
@@ -314,6 +319,44 @@
   </div>
 </section>
 
+
+<section id="indie" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="label mono">Indie · Solo developer</div><h2>My games</h2></div>
+      <p>On the side I make my own games, solo from concept to Steam release: design, code, art pipeline and store page.</p>
+    </div>
+    <div class="grid">
+      <a class="card reveal" href="https://store.steampowered.com/app/3556580/Duckets/" target="_blank" rel="noopener">
+        <div class="thumb steam"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556580/cac9bf5cc3228bf2114c0b327d622cd7e7e366db/header.jpg" alt="Duckets" loading="lazy"></div>
+        <div class="body">
+          <div class="game-top"><div><h3>Duckets</h3><small>Solo · PC · Roguelike deckbuilder</small></div></div>
+          <div class="badges"><span class="badge hl">Coming soon</span></div>
+          <p class="desc">A roguelike deckbuilder about hooking ducks at a village fair. Your bag of ducks is your deck: fish them out, collect charms and hit absurd scores.</p>
+          <span class="link">Wishlist on Steam →</span>
+        </div>
+      </a>
+      <a class="card reveal" href="https://store.steampowered.com/app/5796680/Goat_Buffet/" target="_blank" rel="noopener">
+        <div class="thumb steam"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796680/f0d729e7c6da6cd5275b1e55c2bbefef8e89d29d/header.jpg" alt="Goat Buffet" loading="lazy"></div>
+        <div class="body">
+          <div class="game-top"><div><h3>Goat Buffet</h3><small>Solo · PC · Incremental</small></div></div>
+          <div class="badges"><span class="badge hl">Release: Feb 4, 2027</span></div>
+          <p class="desc">A cozy-chaotic incremental game about a herd of hungry goats that eat everything, from grass and fences to ships and rockets.</p>
+          <span class="link">Wishlist on Steam →</span>
+        </div>
+      </a>
+      <a class="card reveal" href="https://store.steampowered.com/app/5796990/Pup_Nook/" target="_blank" rel="noopener">
+        <div class="thumb steam"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796990/00152a5c470efad4e4ffc4a9009815dea3d66256/header.jpg" alt="Pup Nook" loading="lazy"></div>
+        <div class="body">
+          <div class="game-top"><div><h3>Pup Nook</h3><small>Solo · PC · Desktop companion</small></div></div>
+          <div class="badges"><span class="badge hl">Release: Jan 14, 2027</span></div>
+          <p class="desc">A cozy nook with a pup right on your desktop. Pet your fluffy friend, play with toys, earn hearts and decorate the room.</p>
+          <span class="link">Wishlist on Steam →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
 
 <section id="skills" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
@@ -385,6 +428,12 @@
   document.getElementById('y').textContent = new Date().getFullYear();
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  // Live store numbers: stats.json is refreshed daily by .github/workflows/stats.yml; the HTML keeps a fallback.
+  fetch('stats.json', {cache: 'no-cache'}).then(r => r.json()).then(s => {
+    const fw = s.frostworld;
+    const el = document.querySelector('[data-stat="frostworld.rating"]');
+    if (fw && el) el.textContent = `★ ${fw.rating.toFixed(1)} · ${Math.floor(fw.ratings / 1000)}k+ ratings`;
+  }).catch(() => {});
 </script>
 </body>
 </html>
